@@ -1,0 +1,11 @@
+# Claude Code 설정
+.claude/
+# 개인 기록: 안내와 템플릿만 올려요
+notes/*
+!notes/README.md
+!notes/학습노트_템플릿.md
+# 기타
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

@@ -1,0 +1,60 @@
+﻿봤음,이름,분야,한 줄 소개,링크,한국어,규모,시작 추천,제작자,출처,가이드 파일
+,Protocol Explorer,컴퓨터 과학,HTTP·TCP·DNS·TLS 등 네트워크 프로토콜이 오가는 모습을 패킷 단위로 보여줌,https://protocol-explorer-alpha.vercel.app/,지원,프로토콜 약 40개,DNS → TCP → HTTP → TLS 순서로,Dilum Sanjaya,내가 찾음,guides\01_컴퓨터과학\protocol-explorer.md
+,Algo Lab,컴퓨터 과학,자료구조·알고리즘을 움직이는 다이어그램으로 단계별 학습,https://byte-sized-algorithms.vercel.app/,아마 지원,레슨 86개,,Dilum Sanjaya,Claude 추천,guides\01_컴퓨터과학\algo-lab.md
+,Designed to Scale,컴퓨터 과학,"시스템 디자인: 확장, 로드 밸런싱, 샤딩, 뉴스피드·채팅 설계 실습",https://designed-to-scale.vercel.app/,확인 필요,레슨 40개,Algo Lab 다음에,Dilum Sanjaya,Claude 추천,guides\01_컴퓨터과학\designed-to-scale.md
+,OS Visualized,컴퓨터 과학,"운영체제: 프로세스, CPU 스케줄링, 동기화, 메모리, 파일 시스템, 가상화를 3D 애니메이션으로",https://os-visualized.vercel.app/,아마 지원,레슨 55개 · 10장,"1장 기초부터 순서대로, Linux Journey와 함께",Dilum Sanjaya,내가 찾음,guides\01_컴퓨터과학\os-visualized.md
+,Well-Structured Queries,컴퓨터 과학,"SQL: 데이터베이스, 쿼리, 결과로 만든 앱 화면을 함께 애니메이션으로",https://well-structured-queries.vercel.app/,아마 지원,레슨 57개 · 9장 · 278단계,,Dilum Sanjaya,Claude 추천,guides\01_컴퓨터과학\well-structured-queries.md
+,8 Week SQL Challenge,컴퓨터 과학,"가상 가게(식당, 피자 배달, 은행 등) 데이터를 SQL로 분석하는 실전 케이스 스터디 8개",https://8weeksqlchallenge.com/,미지원,케이스 스터디 8개,Well-Structured Queries로 기초를 잡은 뒤 1번 Danny's Diner부터,Data With Danny (Danny Ma),내가 찾음,guides\01_컴퓨터과학\8-week-sql-challenge.md
+,samwho.dev,컴퓨터 과학,"로드 밸런싱, 해싱, 메모리 할당, LLM 원리를 다룬 비주얼 에세이",https://samwho.dev/,미지원,,Load Balancing 편,Sam Rose,Claude 추천,guides\01_컴퓨터과학\samwho.md
+,VisuAlgo,컴퓨터 과학,정렬·그래프·트리 등 알고리즘을 단계별 애니메이션으로,https://visualgo.net/,확인 필요,,,싱가포르국립대(NUS),Claude 추천,guides\01_컴퓨터과학\visualgo.md
+,Red Blob Games,컴퓨터 과학,"길찾기(A*), 육각형 그리드 등 게임 개발 알고리즘을 직접 만져보며",https://www.redblobgames.com/,미지원,,Introduction to A*,Amit Patel,Claude 추천,guides\01_컴퓨터과학\red-blob-games.md
+,Learn Git Branching,컴퓨터 과학,브라우저에서 Git 명령어를 입력하며 브랜치 구조를 눈으로 확인,https://learngitbranching.js.org/,지원,,Main → Introduction Sequence,Peter Cottle,Claude 추천,guides\01_컴퓨터과학\learn-git-branching.md
+,Nand Game,컴퓨터 과학,NAND 게이트 하나로 시작해 CPU까지 만드는 퍼즐,https://nandgame.com/,미지원,,Electronics 101 논리 장 다음에,,Claude 추천,guides\01_컴퓨터과학\nand-game.md
+,ChipBuilder,컴퓨터 과학,"AND·OR·NOT에서 시작해 가산기, 메모리, ALU, CPU까지 만드는 게임",https://select.supply/,미지원,,,laurentiurad,Claude 추천,guides\01_컴퓨터과학\chipbuilder.md
+,Nand2Tetris,컴퓨터 과학,"NAND 게이트부터 컴퓨터, 컴파일러, 운영체제까지 직접 만드는 강좌",https://www.nand2tetris.org/,미지원,프로젝트 12개,Project 1 (Boolean Logic),Nisan & Schocken,Claude 추천,guides\01_컴퓨터과학\nand2tetris.md
+,Google PAIR Explorables,컴퓨터 과학,AI·머신러닝 개념을 다루는 explorable 모음,https://pair.withgoogle.com/explorables/,미지원,,,Google PAIR,Claude 추천,guides\01_컴퓨터과학\google-pair-explorables.md
+,TensorFlow Playground,컴퓨터 과학,신경망을 브라우저에서 직접 만들고 학습시켜 보기,https://playground.tensorflow.org/,미지원,,원형 데이터셋 + 은닉층 1개,Google,Claude 추천,guides\01_컴퓨터과학\tensorflow-playground.md
+,AI Atlas,컴퓨터 과학,"AI 에이전트, LLM, MCP, Azure, 시스템 디자인, DevOps 등을 애니메이션 다이어그램과 내레이션으로",https://aiatlas.codefirsttech.ai/,미지원,레슨 279개,AI Agents & LLMs 섹션의 LLM 기초부터,Code First Technologies,내가 찾음,guides\01_컴퓨터과학\ai-atlas.md
+,NexoraHub,컴퓨터 과학,"AI 학습 허브: LLM·RAG·에이전트 학습 코스 8개, AI 퀴즈·플래시카드, AI 튜터, 매일 2분 챌린지",https://nexorahub.codefirsttech.ai/,확인 필요,학습 코스 8개,AI Atlas와 같이 (퀴즈 결과가 AI Atlas 레슨으로 연결),Code First Technologies,Claude 추천,guides\01_컴퓨터과학\nexorahub.md
+,loadsketch,컴퓨터 과학,"시스템 설계 시뮬레이터: 설계에 트래픽을 흘려 어디가 먼저 무너지는지 보고, 숨은 장애 찾기까지",https://loadsketch.mclee.dev/,미지원,레슨 34개 · 장애 대응 8개 · 예제 48개,"Course의 0.0 → 0.1 → 1장 순서로, Designed to Scale 다음에",minchenlee (오픈소스),내가 찾음,guides\01_컴퓨터과학\loadsketch.md
+,AnimatedLLM,컴퓨터 과학,LLM이 글을 쓰고 학습하는 과정을 재생 버튼으로 넘겨 보는 애니메이션,https://animatedllm.github.io/,미지원,애니메이션 4개,Text generation basics → Training basics,Zdeněk Kasner (ÚFAL),Claude 추천,guides\01_컴퓨터과학\animatedllm.md
+,CNN Explainer,컴퓨터 과학,이미지를 알아보는 신경망(CNN)의 모든 층을 눌러 보며 계산 과정까지,https://poloclub.github.io/cnn-explainer/,미지원,,예제 사진 하나를 골라 첫 번째 conv 층 눌러 보기,Georgia Tech Polo Club,Claude 추천,guides\01_컴퓨터과학\cnn-explainer.md
+,Diffusion Explainer,컴퓨터 과학,글을 그림으로 바꾸는 Stable Diffusion이 노이즈를 걷어내는 과정을 단계별로,https://poloclub.github.io/diffusion-explainer/,미지원,,재생 버튼을 누르고 Timestep이 올라가는 모습 보기,Georgia Tech Polo Club,Claude 추천,guides\01_컴퓨터과학\diffusion-explainer.md
+,Forward Pass,컴퓨터 과학,"토큰화·어텐션부터 파인튜닝, 양자화, 추론 서빙까지 LLM을 깊게 파는 시각 가이드",https://www.forwardpass.dev/,미지원,주제 8개,Inside the Transformer 5개 장부터,Dor Bernsohn,Claude 추천,guides\01_컴퓨터과학\forward-pass.md
+,GAN Lab,컴퓨터 과학,생성자와 판별자가 겨루며 학습하는 GAN을 브라우저에서 직접 훈련,https://poloclub.github.io/ganlab/,미지원,,기본 데이터에서 재생 버튼 누르기,Georgia Tech · Google PAIR,Claude 추천,guides\01_컴퓨터과학\gan-lab.md
+,Google 머신러닝 단기집중과정,컴퓨터 과학,"선형 회귀에서 신경망, 임베딩, LLM까지 한국어로 배우는 구글의 무료 강좌",https://developers.google.com/machine-learning/crash-course?hl=ko,지원,모듈 12개,선형 회귀 모듈 → 신경망 → 임베딩 → 대규모 언어 모델 소개,Google,Claude 추천,guides\01_컴퓨터과학\google-ml-crash-course.md
+,LLM Visualization,컴퓨터 과학,GPT 구조를 3D로 펼쳐 놓고 숫자가 층을 지나가는 과정을 단계별로,https://bbycroft.net/llm,미지원,모델 4개 · 단계별 해설,nano-gpt의 Introduction부터 순서대로,Brendan Bycroft,Claude 추천,guides\01_컴퓨터과학\llm-visualization.md
+,MLU-Explain,컴퓨터 과학,"신경망, 결정 트리, 편향-분산 등 머신러닝 핵심 개념을 스크롤하며 보는 비주얼 에세이",https://mlu-explain.github.io/,미지원,글 14개,Linear Regression → Neural Networks,Amazon MLU,Claude 추천,guides\01_컴퓨터과학\mlu-explain.md
+,Raft,컴퓨터 과학,분산 합의 알고리즘 Raft: 서버 5대가 리더를 뽑고 로그를 맞추는 과정을 직접 조작,https://raft.github.io/,미지원,서버 5대 시뮬레이션,페이지 중간의 Raft Visualization,Diego Ongaro · John Ousterhout,Claude 추천,guides\01_컴퓨터과학\raft.md
+,System Design Simulator,컴퓨터 과학,시스템 디자인 면접 문제와 Raft·B-Tree·캐시 등 내부 원리를 움직이는 위젯으로,https://systemdesignsimulator.org/,미지원,설계 27개 · 내부 원리 32개 · 알고리즘 47개,URL Shortener → News Feed → 내부 원리의 Cache Strategies,Rahul Kumar,Claude 추천,guides\01_컴퓨터과학\system-design-simulator.md
+,Transformer Explainer,컴퓨터 과학,브라우저에서 진짜 GPT-2를 돌리며 다음 단어가 정해지는 과정을 눈으로,https://poloclub.github.io/transformer-explainer/,미지원,설명 20단계,예제 문장으로 temperature를 바꿔 보기,Georgia Tech Polo Club,Claude 추천,guides\01_컴퓨터과학\transformer-explainer.md
+,Linux Journey,리눅스·셸,"리눅스 기초부터 파일, 권한, 프로세스, 네트워킹까지 구조화된 무료 강좌",https://labex.io/linuxjourney,확인 필요,모듈 19개,리눅스 입문은 여기부터,LabEx (오픈소스),Claude 추천,guides\02_리눅스셸\linux-journey.md
+,iximiuz Labs Shell Gyms,리눅스·셸,브라우저에서 진짜 리눅스 환경을 띄워 셸 기초를 손에 익히는 실습,https://labs.iximiuz.com/shell-gyms/meet-the-linux-shell,미지원,,Meet the Linux Shell,Ivan Velichko,Claude 추천,guides\02_리눅스셸\iximiuz-shell-gyms.md
+,OverTheWire Bandit,리눅스·셸,SSH로 실제 서버에 접속해 다음 레벨 비밀번호를 찾는 워게임,https://overthewire.org/wargames/bandit/,미지원,레벨 34개,기초 명령어를 익힌 뒤 Level 0부터,OverTheWire,Claude 추천,guides\02_리눅스셸\overthewire-bandit.md
+,Terminus,리눅스·셸,"ls, cd, cat 등으로 판타지 세계를 탐험하는 텍스트 어드벤처",https://web.mit.edu/mprat/Public/web/Terminus/Web/main.html,미지원,,완전 처음이라면 가볍게,MIT 학생들,Claude 추천,guides\02_리눅스셸\terminus.md
+,cmdchallenge,리눅스·셸,한 줄 명령어로 푸는 bash 문제를 브라우저에서 바로,https://cmdchallenge.com/,미지원,,파이프·grep 연습용,,Claude 추천,guides\02_리눅스셸\cmdchallenge.md
+,The Command Line Murders,리눅스·셸,파일 속 단서를 grep 등으로 뒤져 범인을 찾는 추리 게임,https://github.com/veltman/clmystery,미지원,,,Noah Veltman,Claude 추천,guides\02_리눅스셸\command-line-murders.md
+,Bashcrawl,리눅스·셸,디렉터리를 던전처럼 탐험하는 터미널 어드벤처,https://gitlab.com/slackermedia/bashcrawl,미지원,,,Slackermedia,Claude 추천,guides\02_리눅스셸\bashcrawl.md
+,SadServers,리눅스·셸,고장 난 실제 서버를 고치는 '리눅스판 LeetCode' (무료+유료),https://sadservers.com/,미지원,,"Bandit 다음, Easy 시나리오부터",,Claude 추천,guides\02_리눅스셸\sadservers.md
+,explainshell,리눅스·셸,명령어를 붙여넣으면 옵션 하나하나를 man 페이지와 연결해 설명,https://explainshell.com/,미지원,,모르는 명령어 볼 때마다,,Claude 추천,guides\02_리눅스셸\explainshell.md
+,The Missing Semester,리눅스·셸,"MIT 강의: 셸, 셸 스크립트, Vim, Git 등 개발 도구 사용법",https://missing.csail.mit.edu/,확인 필요,,1강 The Shell,MIT CSAIL,Claude 추천,guides\02_리눅스셸\missing-semester.md
+,The Linux Command Line,리눅스·셸,명령줄과 셸 스크립트를 처음부터 다루는 무료 책,https://linuxcommand.org/tlcl.php,미지원,책 (무료 PDF),참고서로 곁에 두기,William Shotts,Claude 추천,guides\02_리눅스셸\the-linux-command-line.md
+,Well-Kept Secrets,보안,"옛날 암호부터 HTTPS, 비트코인, 양자컴퓨터까지 보안의 원리",https://well-kept-secrets.vercel.app/,아마 지원,레슨 80개 · 14장,pwn.college 전에 개념 잡기,Dilum Sanjaya,내가 찾음,guides\03_보안\well-kept-secrets.md
+,pwn.college,보안,"브라우저 속 실제 리눅스 환경에서 해킹 실습, 벨트 제도",https://pwn.college/dojos,미지원,핵심 도장 4개 + 커뮤니티 80여 개,Linux Luminarium → Computing 101,애리조나 주립대(ASU),내가 찾음,guides\03_보안\pwn-college.md
+,How It's Wired,전기·전자,"집 안 전기: 회로, 분전반, 차단기, 스위치, 모터, 태양광",https://how-its-wired.vercel.app/ko,지원,레슨 37개,1장 전등 켜기부터,Dilum Sanjaya,내가 찾음,guides\04_전기전자\how-its-wired.md
+,Electronics 101,전기·전자,"저항, LED, 커패시터, 트랜지스터, 555 타이머, 논리 게이트",https://electronics-101-six.vercel.app/,확인 필요,레슨 68개,How It's Wired 다음에,Dilum Sanjaya,내가 찾음,guides\04_전기전자\electronics-101.md
+,Learn Arduino,전기·전자,3D 아두이노 보드에 회로를 연결하고 코드를 실행,https://learn-arduino-red.vercel.app/,확인 필요,레슨 16개,,Dilum Sanjaya,Claude 추천,guides\04_전기전자\learn-arduino.md
+,Learn ESP32,전기·전자,"ESP32로 센서·모터 연결, Wi-Fi·블루투스 통신까지",https://learn-esp32.vercel.app/,확인 필요,레슨 20개,Learn Arduino 다음에,Dilum Sanjaya,Claude 추천,guides\04_전기전자\learn-esp32.md
+,RoverKit,전기·전자,4륜 로봇카를 3D로 조립하고 시뮬레이터에서 운전,https://roverkit.vercel.app/,확인 필요,조립 10단계,,Dilum Sanjaya,Claude 추천,guides\04_전기전자\roverkit.md
+,Spark to Wheels,자동차·기계,"엔진, 변속기, 차동장치, 조향, 브레이크, 서스펜션",https://spark-to-wheels.vercel.app/,아마 지원,레슨 32개,1.1 4행정 사이클,Dilum Sanjaya,Claude 추천,guides\05_자동차기계\spark-to-wheels.md
+,CrankLab,자동차·기계,직렬·V형·박서 엔진 배열과 점화 순서를 바꿔보는 엔진 탐색기 (소리 포함),https://cranklab.mroy.dev/,미지원,,Spark to Wheels 엔진 장 다음에,,Claude 추천,guides\05_자동차기계\cranklab.md
+,Animagraffs,자동차·기계,"엔진, 변속기, 제트엔진 등을 3D 애니메이션으로 분해",https://animagraffs.com/,미지원,,,Jacob O'Neal,Claude 추천,guides\05_자동차기계\animagraffs.md
+,NASA Beginner's Guide to Aeronautics,비행기,"날개 양력 실험, 제트엔진 시뮬레이터(EngineSim), 라이트 형제 비행기",https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/,미지원,,,NASA 글렌 연구소,Claude 추천,guides\06_비행기\nasa-beginners-guide.md
+,How Things Fly,비행기,"스미소니언 항공우주박물관: 비행의 네 가지 힘, 날개 원리, 조종 체험",https://howthingsfly.si.edu/,미지원,,,스미소니언,Claude 추천,guides\06_비행기\how-things-fly.md
+,Backcountry 101,생활 기술,"불 피우기, 정수, 은신처, 구조 신호 등 생존 기술을 3D로",https://backcountry-101.vercel.app/,확인 필요,,?lesson=fire (불 피우기),Dilum Sanjaya,내가 찾음,guides\07_생활기술\backcountry-101.md
+,Bartosz Ciechanowski,종합·기타,"비행기 날개, 내연기관, 기계식 시계, GPS, 카메라 등 인터랙티브 해설",https://ciechanow.ski/,미지원,,Airfoil 편,Bartosz Ciechanowski,Claude 추천,guides\08_종합기타\ciechanowski.md
+,TestIt3D,종합·기타,"가전·산업 기계 45종 3D 모델, 구멍 막기 같은 '만약에' 실험",https://testit3d.com/machines/,미지원,기계 45종,"가스터빈, 하이브리드 자동차",,내가 찾음,guides\08_종합기타\testit3d.md
+,Nicky Case,종합·기타,게임이론(신뢰의 진화) 등을 짧은 게임처럼 배우는 설명,https://ncase.me/,확인 필요,,The Evolution of Trust,Nicky Case,Claude 추천,guides\08_종합기타\nicky-case.md
+,Explorable Explanations,모음 사이트,물리부터 철학까지 explorable 모음,https://explorabl.es/,미지원,,,Nicky Case 외,Claude 추천,guides\09_모음사이트\explorable-explanations.md
+,awesome-explorables,모음 사이트,explorable 엄선 목록 (GitHub),https://github.com/blob42/awesome-explorables,미지원,,,,Claude 추천,guides\09_모음사이트\awesome-explorables.md
+,dilum.dev,모음 사이트,"Dilum Sanjaya 개인 사이트: 학습 앱, CodePen 데모, AI 실험작",https://dilum.dev/,미지원,,,Dilum Sanjaya,Claude 추천,guides\09_모음사이트\dilum-dev.md

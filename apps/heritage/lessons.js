@@ -1,0 +1,7 @@
+"use strict";
+startCourse("heritage",{chapters:[
+  ["바다를 지킨 배",[FLATHULL,PANOK,TURTLEBOAT,OARSTROKE,SINGIGEON]],
+  ["흙과 종이와 쇠와 물감",[CELADON,SANGGAM,ONGGI,HANJI,BANGJJA,NATDYE]],
+  ["바람을 타고 바다로",[SAILWIND,TACKING,SAILTRIM,RIGTYPE,SHIPSPEED]],
+  ["위치를 알아내고 길을 밝히기",[LATFIND,DEADRECK,LONGPROB,MARINECLK,LIGHTHSE,PALMILAMP]]
+],cases:CASES,sheet:SHEET});

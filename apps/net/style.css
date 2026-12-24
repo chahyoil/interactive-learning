@@ -1,0 +1,12 @@
+/* 인터넷 앱만의 분위기: 바다와 지도 */
+:root{
+  --bg:#d9e6ef; --panel:#f9fcfe; --stage:#e6f1f8; --line:#c4d6e3; --line2:#97b2c6; --grid:#d3e3ee;
+  --ink:#14263a; --ink2:#3d566d; --ink3:#647e95; --outline:#14263a; --shadow:#1d4465; --road:#9dbbd2; --line-art:#16293d;
+}
+:root[data-theme="dark"]{
+  --bg:#06101a; --panel:#0e1c2a; --stage:#0a1622; --line:#1e3447; --line2:#365571; --grid:#122536;
+  --ink:#eaf4fb; --ink2:#b5cadb; --ink3:#7e99ae; --outline:#030910; --shadow:#000; --road:#41627e; --line-art:#030910;
+}
+.stage{background-image:radial-gradient(circle at 50% 120%,transparent 0 199px,var(--grid) 200px 202px,transparent 203px 299px,var(--grid) 300px 302px,transparent 303px 399px,var(--grid) 400px 402px,transparent 403px 499px,var(--grid) 500px 502px,transparent 503px 599px,var(--grid) 600px 602px,transparent 603px)}
+.grid line{opacity:.3} .wire.road{stroke-width:7}
+:root[data-theme="dark"] .pill.ok rect{fill:#17402a;stroke:#6cc287} :root[data-theme="dark"] .pill.ok text{fill:#d5f3dd}

@@ -1,0 +1,7 @@
+"use strict";
+startCourse("statecraft",{chapters:[
+  ["법과 기록으로 나라를 세워요",[HAMMURABI,NILE,ROMANCENSUS,HOPAE,GYEONGGUK]],
+  ["하나로 맞춘 나라",[QINUNIFY,TRANSACT,JUNGUN,SALTIRON,EXAM,EXAMSIM]],
+  ["세금과 곡식을 다루는 방법",[JOYONGJO,TAXCALC,DAEDONG,GYUNYEOK,SANGPYEONG,HWANGOK]],
+  ["개혁의 성공과 실패",[WANGANSHI,CALENDAR,REFORMWHY,TWOREADS,POLICYLAB]]
+],cases:CASES,sheet:SHEET});

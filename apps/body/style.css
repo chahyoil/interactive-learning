@@ -1,0 +1,12 @@
+/* 몸속 탐험 앱만의 분위기: 따뜻한 살구빛 */
+:root{
+  --bg:#f3e6e1; --panel:#fffaf7; --stage:#fbf0eb; --line:#e8d2c9; --line2:#cda99c; --grid:#f0dbd2;
+  --ink:#33201d; --ink2:#64483f; --ink3:#8d6e64; --outline:#33201d; --shadow:#6b3a30; --road:#dfb9ab; --line-art:#3a2320;
+}
+:root[data-theme="dark"]{
+  --bg:#170d0d; --panel:#261716; --stage:#1f1211; --line:#412a28; --line2:#6b4a45; --grid:#33201f;
+  --ink:#fbeeea; --ink2:#dcc3bb; --ink3:#ad8f86; --outline:#0e0707; --shadow:#000; --road:#6d443c; --line-art:#0e0707;
+}
+.stage{background-image:radial-gradient(circle at 50% 50%,transparent 0 118px,var(--grid) 119px 120px,transparent 121px);background-size:240px 240px;background-position:center}
+.grid line{opacity:.45} .wire.road{stroke-width:7}
+:root[data-theme="dark"] .pill.ok rect{fill:#17402a;stroke:#6cc287} :root[data-theme="dark"] .pill.ok text{fill:#d5f3dd}

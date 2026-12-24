@@ -1,0 +1,12 @@
+/* 원자와 결합 앱만의 분위기: 실험실 민트 */
+:root{
+  --bg:#dcebe8; --panel:#fafdfc; --stage:#ebf5f3; --line:#c9dcd8; --line2:#9dbab4; --grid:#d5e6e2;
+  --ink:#17292a; --ink2:#415859; --ink3:#688080; --outline:#17292a; --shadow:#254a4c; --road:#a8c4c0; --line-art:#1c3032;
+}
+:root[data-theme="dark"]{
+  --bg:#081415; --panel:#10201f; --stage:#0c1a1a; --line:#213a39; --line2:#3b5e5c; --grid:#142827;
+  --ink:#e9f6f4; --ink2:#b6cfcc; --ink3:#81a09d; --outline:#040c0c; --shadow:#000; --road:#43625f; --line-art:#040c0c;
+}
+.stage{background-image:repeating-linear-gradient(60deg,transparent 0 38px,var(--grid) 38px 39px),repeating-linear-gradient(-60deg,transparent 0 38px,var(--grid) 38px 39px);background-position:center}
+.grid line{opacity:0} .wire.road{stroke-width:7}
+:root[data-theme="dark"] .pill.ok rect{fill:#17402a;stroke:#6cc287} :root[data-theme="dark"] .pill.ok text{fill:#d5f3dd}

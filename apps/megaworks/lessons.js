@@ -1,0 +1,7 @@
+"use strict";
+startCourse("megaworks",{chapters:[
+  ["변방을 막은 큰 벽",[QINWALL,MINGWALL,WALLCALC,WALLSUPPLY,CORVEE]],
+  ["물을 나누고 끌어와요",[DUJIANGYAN,WEIRSIM,ZHENGGUO,ANGKOR,NILELABOR,INCATERRACE]],
+  ["곡식을 실어 나르는 길",[SUICANAL,CANALCOST,PONDLOCK,ROMANNET,JOUN,SUIFALL]],
+  ["비용, 대가, 그 뒤",[JEDEOK,CHEONGGYE,MAINTAIN,WHYBUILD,LEGACY]]
+],cases:CASES,sheet:SHEET});

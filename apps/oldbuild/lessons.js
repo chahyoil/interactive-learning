@@ -1,0 +1,7 @@
+"use strict";
+startCourse("oldbuild",{chapters:[
+  ["나무 짜 맞추기",[JOINT,FRAME,BRACKET,TILEROOF,GRENGI]],
+  ["흙과 벽돌과 짚",[EARTHWALL,BRICK,THATCH,STONEWORK,LIME]],
+  ["돌과 콘크리트로 높이 올리기",[STONEPAGODA,WOODPAGODA,PANTHEON,ROMANCONCRETE,BRUNEL]],
+  ["성당과 다리",[GOTHIC,FLYBUT,CATENARY,STONEBRIDGE,ARCHBRIDGE,ROPEBRIDGE]]
+],cases:CASES,sheet:SHEET});

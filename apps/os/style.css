@@ -1,0 +1,17 @@
+/* 운영체제 앱만의 분위기: 회로 기판 위의 부품 */
+:root{
+  --bg:#e4e6e1; --panel:#fbfbf8; --stage:#eef1ea; --line:#d3d8cc; --line2:#b0b8a6; --grid:#dbe1d3;
+  --ink:#1e2720; --ink2:#48534a; --ink3:#6b766c; --outline:#1e2720; --shadow:#39463a; --road:#bfc9b6; --line-art:#1e2720;
+  --block-t:#ffffff; --block-l:#e6eae0; --block-r:#cdd4c5; --dark-t:#5c6f68; --dark-l:#3a4b46; --dark-r:#28352f;
+  --pad:#fff; --pad-l:#dde4d5; --pad-r:#c5cfbb;
+}
+:root[data-theme="dark"]{
+  --bg:#0c1210; --panel:#15201c; --stage:#101a16; --line:#263730; --line2:#40594d; --grid:#1a2a23;
+  --ink:#edf4ee; --ink2:#bccabf; --ink3:#8b9c90; --outline:#060b09; --shadow:#000; --road:#33493f; --line-art:#060b09;
+  --block-t:#e8efe8; --block-l:#bcc9be; --block-r:#96a69a; --dark-t:#6b8178; --dark-l:#465a52; --dark-r:#30403a;
+  --pad:#20332b; --pad-l:#192a23; --pad-r:#13211b;
+}
+:root[data-accent="steel"]{--acc:#2f7d6b} :root[data-theme="dark"][data-accent="steel"]{--acc:#62c2a8}
+.stage{background-image:radial-gradient(var(--grid) 2px,transparent 2.4px);background-size:40px 40px;background-position:center}
+.grid line{opacity:.55}
+:root[data-theme="dark"] .pill.ok rect{fill:#17402a;stroke:#6cc287} :root[data-theme="dark"] .pill.ok text{fill:#d5f3dd}

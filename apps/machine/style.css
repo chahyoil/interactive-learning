@@ -1,0 +1,12 @@
+/* 엔진·비행기·기계 앱만의 분위기: 정비소 설계 종이 */
+:root{
+  --bg:#dfe3e8; --panel:#fafbfc; --stage:#edf0f3; --line:#cdd3da; --line2:#a3adb8; --grid:#d8dde3;
+  --ink:#1c232c; --ink2:#46515e; --ink3:#6d7986; --outline:#1c232c; --shadow:#2c3a4a; --road:#aab4bf; --line-art:#1d2736;
+}
+:root[data-theme="dark"]{
+  --bg:#0e1115; --panel:#191e25; --stage:#14181e; --line:#2c343e; --line2:#48535f; --grid:#1f262e;
+  --ink:#eef1f5; --ink2:#c0c9d2; --ink3:#8a96a3; --outline:#070a0d; --shadow:#000; --road:#56626f; --line-art:#070a0d;
+}
+.stage{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:28px 28px;background-position:center}
+.grid line{opacity:.35} .wire.road{stroke-width:7}
+:root[data-theme="dark"] .pill.ok rect{fill:#17402a;stroke:#6cc287} :root[data-theme="dark"] .pill.ok text{fill:#d5f3dd}

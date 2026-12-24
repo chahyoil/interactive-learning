@@ -1,0 +1,18 @@
+/* 시스템 디자인 앱만의 분위기: 모눈 청사진 */
+:root{
+  --bg:#dfe7ef; --panel:#f8fafc; --stage:#edf3f9; --line:#cdd8e4; --line2:#a9bacb; --grid:#d3dfeb;
+  --ink:#17253d; --ink2:#43546d; --ink3:#66778f; --outline:#17253d; --shadow:#2b4466; --road:#bccbdb; --line-art:#17253d;
+  --block-t:#ffffff; --block-l:#e3eaf2; --block-r:#c9d5e2; --dark-t:#5b6c8a; --dark-l:#35445f; --dark-r:#24304a;
+  --pad:#fff; --pad-l:#dbe5ef; --pad-r:#c3d1df;
+}
+:root[data-theme="dark"]{
+  --bg:#081425; --panel:#0f2038; --stage:#0b1a30; --line:#1e3553; --line2:#36537a; --grid:#15294a;
+  --ink:#eaf2fb; --ink2:#b6c6da; --ink3:#8399b5; --outline:#050d1a; --shadow:#000; --road:#2c4a70; --line-art:#050d1a;
+  --block-t:#e8eef6; --block-l:#b9c6d6; --block-r:#93a4b9; --dark-t:#6a7c9b; --dark-l:#455673; --dark-r:#2f3d57;
+  --pad:#1b3558; --pad-l:#152a48; --pad-r:#102139;
+}
+:root[data-accent="blue"]{--acc:#2563c4} :root[data-theme="dark"][data-accent="blue"]{--acc:#63a4f4}
+.stage{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:120px 120px;background-position:center}
+.grid line{opacity:.75}
+.head h1::before{content:attr(data-no);font:700 13px var(--mono);color:var(--acc);display:block;letter-spacing:0}
+:root[data-theme="dark"] .pill.mute rect{fill:#122542} :root[data-theme="dark"] .pill.ok rect{fill:#17402a;stroke:#6cc287} :root[data-theme="dark"] .pill.ok text{fill:#d5f3dd}

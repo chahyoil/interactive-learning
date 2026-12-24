@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>입체로 배우는 앱 모음</title>
+<link rel="stylesheet" href="shared/lesson.css">
+<style>
+body{height:auto;display:block}
+.wrap{max-width:1240px;margin:0 auto;padding:34px 22px 60px}
+.wrap h1{font-size:34px;line-height:1.3;letter-spacing:-.035em;margin:0 0 6px}
+.lead{margin:0;color:var(--ink2);font-size:16px}
+.sec{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;margin:38px 0 14px} .sec h2{margin:0;font-size:21px;letter-spacing:-.02em} .sec span{color:var(--ink3);font-size:14px}
+.apps{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:16px}
+.app{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;color:inherit;text-decoration:none;transition:transform .2s var(--ease),border-color .2s}
+.app:hover{transform:translateY(-3px);border-color:var(--ink3)}
+.pic{position:relative;height:168px;overflow:hidden;background:var(--stage);border-bottom:1px solid var(--line)} .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 6px 10px rgba(0,0,0,.25))} .pic svg{display:block;width:100%;height:100%;overflow:visible}
+.app .tx{padding:14px 16px 15px;display:flex;flex-direction:column;gap:4px;flex:1}
+.app h3{margin:0;font-size:17.5px;letter-spacing:-.02em} .app p{margin:0;color:var(--ink2);font-size:14px;line-height:1.55}
+.app .ft{margin-top:auto;padding-top:9px;display:flex;justify-content:space-between;font-size:12.5px;color:var(--ink3)} .app .ft b{color:var(--acc)}
+.app.soon{opacity:.6} .app.soon:hover{transform:none;border-color:var(--line)} .app.soon .ft b{color:var(--ink3)}
+.pg{height:5px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:7px} .pg i{display:block;height:100%;background:var(--acc)}
+.find{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 0} .find input{flex:1 1 260px;min-width:0;border:1.5px solid var(--line2);border-radius:11px;background:var(--panel);padding:10px 14px;font-size:16px}
+.go-on{flex:0 1 auto;display:flex;align-items:center;gap:10px;background:var(--acc);color:var(--on-acc);border-radius:11px;padding:8px 16px;text-decoration:none;font-weight:700} .go-on small{display:block;font-weight:500;font-size:12.5px;opacity:.9} .go-on[hidden]{display:none}
+.roads{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,370px),1fr));gap:12px}
+.road{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:13px 16px 15px} .road h3{margin:0;font-size:16px;letter-spacing:-.02em} .road p{margin:1px 0 9px;font-size:13.5px;color:var(--ink3)}
+.road ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px} .road li{display:flex;align-items:center;gap:6px;font-size:13.5px} .road li+li::before{content:"→";color:var(--ink3)}
+.road a,.road li span{border:1.5px solid var(--line2);border-radius:99px;padding:3px 11px;text-decoration:none;color:var(--ink);font-weight:600} .road a:hover{border-color:var(--ink3)} .road a.ok{background:var(--acc-w);border-color:var(--acc)} .road li span{color:var(--ink3);border-style:dashed}
+.hits{list-style:none;margin:4px 0 0;padding:0;font-size:13.5px} .hits a{display:block;color:var(--acc);text-decoration:none;padding:2px 0} .hits a:hover{text-decoration:underline}
+details.more{margin-top:12px;font-size:14px;color:var(--ink2)} .more .roads{margin-top:10px}
+.none{color:var(--ink2);margin:26px 0}
+details{margin-top:40px;color:var(--ink3);font-size:13.5px} summary{cursor:pointer} details p{margin:8px 0 0}
+.box path{transition:none}
+@media (max-width:600px){.wrap{padding:22px 12px 40px}.wrap h1{font-size:26px}.apps{gap:12px}.pic{height:150px}.brand{white-space:nowrap}}
+@media (prefers-reduced-motion:reduce){.app:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><g stroke="#23211d" stroke-width="2" stroke-linejoin="round"><path d="M16 3 28 9.5 16 16 4 9.5Z" fill="var(--sun-l)"/><path d="M4 9.5 16 16V29L4 22.5Z" fill="var(--acc-l)"/><path d="M28 9.5 16 16V29L28 22.5Z" fill="var(--acc)"/></g></svg>
+  <div class="brand">입체로 <em>배우는 앱</em></div><div class="sp"></div>
+  <a class="tbtn" href="../index.html">전체 사이트</a><button class="tbtn" id="theme" type="button"></button>
+</header>
+<main class="wrap">
+  <h1>눌러 보고, 움직여 보며 배워요</h1>
+  <p class="lead" id="lead"></p>
+  <div class="find"><input id="q" type="search" placeholder="배우고 싶은 것을 찾아보세요 (예: 블랙홀, 확률, 엔진)" aria-label="앱과 레슨 찾기" autocomplete="off"><a class="go-on" id="last" hidden></a></div>
+  <div id="roads"></div>
+  <div id="mine"></div>
+  <div class="sec" id="dilumHead"><h2>Dilum Sanjaya의 앱</h2><span>원본 사이트가 새 창에서 열려요</span></div>
+  <div class="apps" id="dilum"></div>
+  <details><summary>주제를 참고한 곳</summary><p id="refs"></p></details>
+</main>
+<script src="apps.js"></script>
+<script src="dilum.js"></script>
+<script src="cards/list.js"></script>
+<script src="shared/lesson.js"></script>
+<script>
+"use strict";
+// 카드 그림: [x,y,z,w,d,h,색조,글자,모양]
+const c=CYL, g={axis:"z",p:gearP(10,.14)}, w=WHEEL, gw={axis:"y",p:gearP(11,.14)};
+const ART={
+  llm:[[-110,-20,0,54,44,34,"","오늘"],[-50,-20,0,54,44,34,"","하늘"],[10,-20,0,54,44,34,"","이"],[76,-20,0,54,44,64,"acc","?"]],
+  llmapp:[[-100,-50,0,70,50,14,"sun"],[-100,-50,18,70,50,14,"sun"],[-100,-50,36,70,50,14,""],[0,-40,0,74,74,70,"dark","LLM"],[96,-10,0,56,50,30,"acc","답"]],
+  agent:[[-40,-40,0,80,80,74,"acc","AI"],[-130,-30,0,50,50,26,"sun"],[-30,-130,0,50,50,26,""],[70,-30,0,50,50,26,""],[-30,76,0,50,50,26,"sun"]],
+  dl:[[-110,-60,0,40,40,40,"",0,c],[-110,20,0,40,40,40,"",0,c],[-25,-95,0,40,40,40,"acc",0,c],[-25,-20,0,40,40,40,"acc",0,c],[-25,55,0,40,40,40,"acc",0,c],[65,-20,0,40,40,58,"sun",0,c]],
+  system:[[-120,-25,0,60,60,40,"sun","분배"],[-10,-105,0,54,54,50,"acc"],[-10,-25,0,54,54,50,"acc"],[-10,55,0,54,54,50,"acc"],[90,-32,0,66,66,56,"dark",0,c]],
+  logic:[[-110,-80,0,44,44,16,"sun","1"],[-110,30,0,44,44,16,"","0"],[-30,-50,0,90,80,44,"acc","NAND"],[94,-28,0,44,44,16,"sun","1"]],
+  terminal:[[-80,-60,0,170,110,14,"dark"],[-80,-60,14,170,12,96,"dark","$ ls"],[-50,-30,14,60,50,16,"sun"],[24,-30,14,50,50,16,"acc"]],
+  git:[[-120,-20,0,46,46,46,"acc",0,c],[-50,-20,0,46,46,46,"acc",0,c],[20,-20,0,46,46,46,"acc",0,c],[92,-20,0,46,46,46,"dark",0,c],[-15,-105,0,46,46,46,"sun",0,c],[57,-105,0,46,46,46,"sun",0,c]],
+  algo:[[-115,-20,0,38,44,22,""],[-72,-20,0,38,44,42,""],[-29,-20,0,38,44,62,"sun"],[14,-20,0,38,44,84,""],[57,-20,0,38,44,104,"acc"]],
+  sql:[[-110,-60,0,66,36,10,"acc"],[-40,-60,0,66,36,10,"acc"],[30,-60,0,66,36,10,"acc"],[-110,-20,0,66,36,10,""],[-40,-20,0,66,36,10,""],[30,-20,0,66,36,10,""],[-110,20,0,66,36,20,"sun"],[-40,20,0,66,36,20,"sun"],[30,20,0,66,36,20,"sun"]],
+  machine:[[-110,-10,0,104,26,104,"acc",0,gw],[-4,-10,18,70,26,70,"sun",0,gw],[70,-30,0,70,70,84,"",0,c]],
+  game:[[-110,-30,0,60,60,70,"acc","믿기"],[26,-30,0,74,60,70,"dark","속이기"],[-30,44,0,36,36,8,"sun",0,c],[-30,44,9,36,36,8,"sun",0,c],[-30,44,18,36,36,8,"sun",0,c]],
+  build:[[-70,-60,0,150,120,10,""],[-56,-46,10,24,24,60,"acc"],[40,-46,10,24,24,60,"acc"],[-56,22,10,24,24,60,"acc"],[40,22,10,24,24,60,"acc"],[-70,-60,70,150,120,12,"sun"],[-30,-30,82,60,60,40,""]],
+  vehicle:[[-120,-30,0,40,60,50,""],[80,-30,0,40,60,50,""],[-120,-30,50,240,60,12,"acc"],[-40,-12,62,70,26,26,"sun"],[-70,-34,62,10,8,60,"dark"],[60,-34,62,10,8,60,"dark"]],
+  factory:[[-120,-30,0,240,60,18,"dark"],[-105,-18,18,36,36,30,"sun"],[-45,-18,18,36,36,30,"sun"],[20,-34,18,70,68,74,"acc"],[38,-18,92,30,30,34,"",0,c]],
+  ancient:[[-100,-100,0,200,200,24,"sun"],[-72,-72,24,144,144,24,"sun"],[-44,-44,48,88,88,24,"sun"],[-18,-18,72,36,36,24,"acc"]],
+  cook:[[-80,-80,0,160,160,16,"dark"],[-64,-64,16,128,128,44,"acc",0,c],[-44,-44,60,40,40,14,"sun",0,c],[6,-20,60,40,40,14,"",0,c]],
+  city:[[-110,-110,0,64,64,90,"acc"],[-110,30,0,64,64,50,""],[40,-110,0,64,64,60,""],[40,30,0,64,64,34,"sun"],[-20,-70,0,30,20,14,"bad"],[-16,60,0,20,30,14,"dark"]],
+  money:[[-90,-30,0,56,56,20,"sun",0,c],[-20,-30,0,56,56,44,"sun",0,c],[50,-30,0,56,56,80,"acc",0,c]],
+  music:[[-110,-40,0,30,90,14,""],[-77,-40,0,30,90,14,""],[-44,-40,0,30,90,14,"acc"],[-11,-40,0,30,90,14,""],[22,-40,0,30,90,14,""],[55,-40,0,30,90,14,"sun"],[-88,-40,14,18,50,12,"dark"],[-55,-40,14,18,50,12,"dark"],[11,-40,14,18,50,12,"dark"],[44,-40,14,18,50,12,"dark"]],
+  play:[[-90,-40,0,80,80,80,"acc","5"],[20,-20,0,64,64,64,"","2"],[-40,66,0,60,40,6,"sun"],[-34,60,6,60,40,6,""]],
+  body:[[-70,-40,0,60,70,90,"acc"],[0,-40,0,60,70,90,"bad"],[-52,-20,90,26,26,44,"",0,c],[18,-20,90,26,26,44,"sun",0,c]],
+  earth:[[-100,-100,0,200,200,20,"dark"],[-100,-100,20,200,200,20,"bad"],[-100,-100,40,200,200,16,"sun"],[-100,-100,56,110,200,24,"acc"],[30,-60,56,50,50,40,"",0,c]],
+  robot:[[-60,-50,0,100,100,30,"dark"],[-30,-20,30,40,40,60,"acc",0,c],[-30,-14,90,110,28,26,"sun"],[66,-10,50,20,20,40,""],[56,-24,36,40,50,14,"dark"]],
+  material:[[-130,-30,0,100,60,50,"acc"],[34,-30,0,100,60,50,"acc"],[-24,-30,0,50,60,10,"bad"],[-100,-14,50,40,30,30,"dark"],[64,-14,50,40,30,30,"dark"]],
+  ev:[[-110,-40,18,220,80,34,"acc"],[-60,-34,52,110,68,30,""],[-90,40,0,48,14,48,"dark",0,w],[44,40,0,48,14,48,"dark",0,w],[-40,40,24,70,6,16,"sun"]],
+  signal:[[-110,-20,0,26,40,30,""],[-78,-20,0,26,40,64,"acc"],[-46,-20,0,26,40,90,"acc"],[-14,-20,0,26,40,64,"acc"],[18,-20,0,26,40,30,""],[50,-20,0,26,40,14,"sun"],[82,-20,0,26,40,30,""]],
+  power:[[-110,-50,0,90,90,80,"",0,c],[-90,-30,80,50,50,12,"dark",0,c],[0,-40,0,110,80,40,"acc"],[30,-16,40,34,34,50,"sun",0,c]],
+  hvac:[[-60,-50,0,110,90,120,"acc"],[-44,40,14,78,6,40,""],[-44,40,62,78,6,46,""],[66,-20,0,50,50,20,"sun"]],
+  flow:[[-130,-20,24,90,40,40,"acc"],[-40,-12,32,70,24,24,"acc"],[30,-20,24,90,40,40,"acc"],[-110,-60,0,30,30,16,"sun",0,c],[50,-60,0,30,30,16,"sun",0,c]],
+  maker:[[-90,-70,0,180,150,12,"dark"],[-90,-70,12,14,14,110,"dark"],[76,-70,12,14,14,110,"dark"],[-90,-70,122,180,14,12,"dark"],[-20,-56,84,30,30,38,"sun"],[-40,-10,12,70,70,10,"acc"],[-34,-4,22,58,58,10,"acc"],[-28,2,32,46,46,10,"acc"]],
+  optics:[[-90,-30,0,150,60,90,"dark"],[-60,-20,90,50,36,14,"dark"],[-36,30,14,66,30,66,"acc",0,w],[-22,60,28,38,10,38,"",0,w],[34,30,66,18,6,14,"sun"]],
+  sat:[[-30,-30,40,60,60,60,"acc"],[-140,-10,64,104,20,8,"sun"],[36,-10,64,104,20,8,"sun"],[-14,-14,100,28,28,20,"",0,c]],
+  medical:[[-60,-30,0,120,40,120,"acc",0,w],[-30,14,40,60,90,10,""],[-20,30,50,40,66,14,"sun"]],
+  safety:[[-110,-60,0,60,14,90,"acc"],[-110,-20,0,60,14,90,"acc"],[-110,20,0,60,14,90,"acc"],[10,-50,0,60,60,60,"bad"],[10,40,0,60,60,60,"sun"]],
+  motion:[[-120,-20,0,44,44,20,"sun",0,c],[-40,-20,0,44,44,64,"sun",0,c],[40,-20,0,44,44,90,"acc",0,c],[-120,50,0,220,30,10,"dark"]],
+  thermo:[[-100,-80,0,180,12,100,"acc"],[-70,-40,10,30,30,30,"sun",0,c],[0,-20,40,30,30,30,"sun",0,c],[40,30,0,30,30,30,"bad",0,c],[-40,40,0,30,30,30,"",0,c]],
+  em:[[-120,-20,0,70,40,40,"bad","N"],[-50,-20,0,70,40,40,"acc","S"],[50,-30,0,60,60,80,"sun",0,c]],
+  rel:[[-100,-60,0,200,12,90,"acc"],[-100,50,0,200,12,40,"sun"],[-24,-24,0,48,48,60,"dark",0,c]],
+  quantum:[[-110,-90,0,20,70,90,"dark"],[-110,0,0,20,70,90,"dark"],[60,-90,0,16,160,20,"acc"],[60,-60,20,16,30,60,"sun"],[60,-6,20,16,30,90,"sun"]],
+  particle:[[-60,-60,0,50,50,50,"acc",0,c],[0,-60,0,50,50,50,"bad",0,c],[-60,0,0,50,50,50,"bad",0,c],[0,0,0,50,50,50,"acc",0,c],[100,-10,0,24,24,24,"sun",0,c]],
+  chem:[[-80,-30,0,60,60,60,"bad",0,c],[-20,-70,0,40,40,40,"",0,c],[-20,30,0,40,40,40,"",0,c],[60,-40,0,60,80,12,"acc","H₂O"]],
+  react:[[-110,-40,0,70,70,60,"acc",0,c],[40,-40,0,70,70,60,"sun",0,c],[-30,-14,20,60,16,16,"dark"]],
+  lifechem:[[-90,-40,0,110,70,36,"acc","비누"],[50,-60,0,34,34,34,"",0,c],[70,10,0,48,48,48,"",0,c],[-60,50,0,28,28,28,"sun",0,c]],
+  calc:[[-110,-20,0,30,50,20,"acc"],[-76,-20,0,30,50,40,"acc"],[-42,-20,0,30,50,62,"acc"],[-8,-20,0,30,50,80,"sun"],[26,-20,0,30,50,92,"acc"],[60,-20,0,30,50,98,"acc"]],
+  linalg:[[-110,-110,0,70,70,10,""],[-34,-110,0,70,70,10,"acc"],[-110,-34,0,70,70,10,"acc"],[-34,-34,0,70,70,50,"sun"]],
+  stats:[[-110,-20,0,30,50,16,""],[-76,-20,0,30,50,44,"acc"],[-42,-20,0,30,50,84,"acc"],[-8,-20,0,30,50,96,"sun"],[26,-20,0,30,50,60,"acc"],[60,-20,0,30,50,20,""]],
+  geom:[[-90,-90,0,80,80,12,"acc"],[-90,0,0,80,80,12,"sun"],[10,-60,0,90,90,60,"",0,c]],
+  number:[[-100,-60,0,50,50,50,"acc","2"],[-40,-60,0,50,50,50,"acc","3"],[20,-60,0,50,50,50,"acc","5"],[-70,20,0,50,50,30,"","4"],[-10,20,0,50,50,30,"","6"]],
+  cell:[[-90,-90,0,180,180,14,"acc",0,c],[-40,-40,14,70,70,40,"sun",0,c],[46,20,14,30,30,20,"",0,c],[-70,40,14,30,30,20,"bad",0,c]],
+  evo:[[-110,30,0,46,46,20,"acc",0,c],[-40,0,0,46,46,40,"acc",0,c],[30,-30,0,46,46,62,"sun",0,c],[90,-70,0,46,46,84,"acc",0,c]],
+  brain:[[-70,-70,0,140,120,50,"acc",0,c],[-50,-50,50,60,90,24,"sun",0,c],[16,-50,50,50,90,24,"",0,c]],
+  plant:[[-14,-14,0,28,28,70,"dark",0,c],[-60,-60,70,120,120,30,"acc",0,c],[-40,-40,100,80,80,26,"acc",0,c],[60,40,0,36,36,20,"sun",0,c]],
+  net:[[-120,-20,0,50,50,50,"acc"],[-30,-90,0,50,50,30,""],[-30,40,0,50,50,30,""],[60,-20,0,60,60,80,"dark"],[-54,-6,0,16,16,16,"sun"]],
+  sec:[[-70,-50,0,140,100,80,"acc"],[-40,-20,80,16,30,50,"dark"],[24,-20,80,16,30,50,"dark"],[-40,-20,130,80,30,16,"dark"],[-14,50,24,28,8,34,"sun"]],
+  os:[[-90,-70,0,180,140,20,"dark"],[-76,-56,20,50,50,30,"acc"],[-20,-56,20,50,50,30,"sun"],[36,-56,20,40,50,30,""],[-76,10,20,152,46,20,"acc"]],
+  gfx:[[-110,-60,0,90,90,90,"acc"],[20,-40,0,70,70,70,"",0,c],[60,60,0,40,40,20,"sun"]],
+  lang:[[-30,-100,0,50,50,60,"acc","+"],[-90,-10,0,50,50,40,"sun","2"],[30,-10,0,50,50,40,"acc","×"],[0,70,0,40,40,20,"","3"],[66,70,0,40,40,20,"","4"]],
+  cosmos:[[-90,-90,0,180,180,8,"dark",0,c],[-24,-24,8,48,48,30,"sun",0,c],[40,-50,8,22,22,14,"acc",0,c],[-70,30,8,22,22,14,"acc",0,c]],
+  hangul:[[-90,-60,0,70,70,40,"acc","ㄱ"],[0,-60,0,70,70,40,"sun","ㅏ"],[-44,30,0,70,70,24,"","ㅁ"]],
+  organic:[[-100,-20,0,44,44,44,"dark",0,c],[-40,-50,0,44,44,44,"dark",0,c],[20,-20,0,44,44,44,"dark",0,c],[80,-50,0,44,44,44,"acc",0,c]],
+  analysis:[[-110,-30,0,40,60,110,"",0],[-40,-10,0,70,30,20,"acc"],[50,-20,0,50,50,40,"sun",0,c]],
+  drug:[[-90,-30,20,60,60,40,"acc",0,w],[-30,-30,20,60,60,40,"",0,w],[60,-10,0,50,50,30,"sun",0,c]],
+  chemplant:[[-100,-30,0,50,50,120,"acc",0,c],[-20,-40,0,70,70,60,"",0,c],[70,-20,0,50,50,90,"sun",0,c]],
+  circuit:[[-100,-60,0,200,120,10,"dark"],[-70,-30,10,50,50,24,"acc"],[10,-40,10,30,30,40,"sun",0,c],[50,10,10,36,24,14,""]],
+  civil:[[-110,-60,0,90,140,40,"acc"],[-20,-60,0,40,140,90,""],[22,-60,0,90,140,14,"sun"]],
+  flight:[[-30,-30,30,60,60,24,"acc"],[-110,-110,44,70,70,8,"sun",0,c],[40,-110,44,70,70,8,"sun",0,c],[-110,40,44,70,70,8,"sun",0,c],[40,40,44,70,70,8,"sun",0,c]],
+  rail:[[-120,-24,16,150,48,50,"acc"],[34,-24,16,80,48,36,"sun"],[-130,-30,0,260,10,10,"dark"],[-130,26,0,260,10,10,"dark"]],
+  "protocol-explorer":[[-120,-30,0,60,60,56,"acc"],[-34,-14,0,30,30,20,"sun"],[8,-14,0,30,30,20,"sun"],[62,-30,0,60,60,56,"dark"]],
+  "algo-lab":[[-30,-95,0,48,48,60,"acc"],[-90,-20,0,48,48,36,""],[30,-20,0,48,48,36,""],[-110,56,0,40,40,20,"sun"],[-50,56,0,40,40,20,"sun"]],
+  "designed-to-scale":[[-110,-40,0,62,62,30,"sun"],[-20,-100,0,56,56,40,"acc"],[-20,-30,0,56,56,40,"acc"],[-20,40,0,56,56,40,"acc"],[76,-34,0,62,62,44,"",0,c]],
+  "os-visualized":[[-90,-70,0,180,130,16,"dark"],[-70,-50,16,50,40,24,"acc"],[-10,-50,16,50,40,40,"sun"],[-70,6,16,50,40,40,"sun"],[-10,6,16,50,40,24,""]],
+  "well-structured-queries":[[-110,-40,0,74,74,24,"acc",0,c],[-110,-40,26,74,74,24,"acc",0,c],[-110,-40,52,74,74,24,"acc",0,c],[10,-40,0,110,24,12,"sun"],[10,-10,0,110,24,12,""],[10,20,0,110,24,12,""]],
+  "well-kept-secrets":[[-50,-30,0,110,64,74,"acc"],[-34,-14,74,16,32,44,"dark"],[28,-14,74,16,32,44,"dark"],[-34,-14,118,78,32,14,"dark"]],
+  "how-its-wired":[[-90,-60,0,130,110,70,""],[-90,-60,70,130,110,12,"acc"],[70,-20,0,44,44,90,"sun"]],
+  "electronics-101":[[-110,-60,0,220,120,10,"acc"],[-80,-20,10,70,26,22,"sun"],[20,-30,10,44,44,50,"",0,c]],
+  "learn-arduino":[[-110,-60,0,200,120,10,"acc"],[-96,-44,10,40,34,24,""],[-20,-16,10,90,30,12,"dark"],[-50,36,10,130,14,16,"dark"]],
+  "learn-esp32":[[-90,-50,0,180,100,10,"dark"],[-70,-34,10,70,66,16,""],[20,-34,10,50,66,8,"sun"]],
+  "roverkit":[[-70,-30,26,150,64,26,"acc"],[-40,-14,52,60,34,26,"sun"],[-74,36,0,56,16,56,"dark",0,w],[34,36,0,56,16,56,"dark",0,w]],
+  "spark-to-wheels":[[-110,-30,0,90,60,70,"acc"],[-6,-14,24,70,24,24,""],[70,-10,0,84,20,84,"dark",0,w]],
+  "backcountry-101":[[-50,-20,0,100,18,18,"sun"],[-10,-60,0,18,100,18,"sun"],[-26,-36,18,52,52,22,"bad",0,c],[-14,-24,40,28,28,34,"sun",0,c]],
+  "dilum-dev":[[-100,-60,0,60,60,30,"acc"],[-30,-60,0,60,60,50,"sun"],[40,-60,0,60,60,30,""],[-100,10,0,60,60,50,""],[-30,10,0,60,60,30,"dark"],[40,10,0,60,60,50,"acc"]]
+};
+const COLOR={"protocol-explorer":"blue","algo-lab":"violet","designed-to-scale":"cyan","well-structured-queries":"plum","well-kept-secrets":"steel","how-its-wired":"olive","electronics-101":"green","learn-arduino":"teal","learn-esp32":"rose","roverkit":"brick","spark-to-wheels":"wine","backcountry-101":"green"};
+const SQUARE=[[-.5,-.5],[.5,-.5],[.5,.5],[-.5,.5]];
+// 3D 모형을 찍은 카드 그림(cards/<id>.webp). 목록은 cards/list.js
+function art(id){
+  if(typeof CARDS=="object"&&CARDS.includes(id)){ let grid=""; for(let i=-400;i<=400;i+=50) for(const [a,b] of [[P(i,-400),P(i,400)],[P(-400,i),P(400,i)]]) grid+=`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}"/>`;
+    return `<div class="pic"><svg viewBox="-150 -84 300 168" aria-hidden="true"><g class="grid">${grid}</g></svg><img src="cards/${id}.webp" alt="" loading="lazy" width="600" height="336"></div>`; }
+  const bs=(ART[id]||[[-30,-30,0,60,60,60,"acc"]]).map(([x,y,z,w,d,h,tone,face,shape])=>({x,y,z,w,d,h,tone,face,rot:0,...(shape||{axis:"z",p:SQUARE})}));
+  const out=[], seen=new Set(), visit=b=>{ if(seen.has(b)) return; seen.add(b); bs.forEach(o=>o!==b&&!seen.has(o)&&before(o,b)&&visit(o)); out.push(b); }; bs.slice().sort((a,b)=>a.x+a.y+a.z-b.x-b.y-b.z).forEach(visit);
+  const all=[], path=a=>a.map(q=>"M"+pts(q)+"Z").join("");
+  const body=out.map(b=>{ const m=extrude(b,b.h); m.sil.forEach(q=>all.push(...q)); const f=P(b.x+b.w/2,b.y+b.d,b.z+b.h/2);
+    return `<g class="box ${b.tone}">${["sil","l","r","t"].map(k=>`<path class="${k}" d="${path(m[k])}"/>`).join("")}${b.face?`<text class="f" font-size="20" transform="matrix(${C} .5 0 1 ${f[0]} ${f[1]})">${b.face}</text>`:""}</g>`; }).join("");
+  const X=all.map(q=>q[0]), Y=all.map(q=>q[1]), cx=(Math.min(...X)+Math.max(...X))/2, cy=(Math.min(...Y)+Math.max(...Y))/2, u=Math.max((Math.max(...X)-Math.min(...X)+50)/300,(Math.max(...Y)-Math.min(...Y)+36)/168,.95);
+  let grid=""; for(let i=-400;i<=400;i+=50) for(const [a,b] of [[P(i,-400),P(i,400)],[P(-400,i),P(400,i)]]) grid+=`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}"/>`;
+  return `<div class="pic"><svg viewBox="${cx-150*u} ${cy-84*u} ${300*u} ${168*u}" aria-hidden="true"><g class="grid">${grid}</g>${body}</svg></div>`;
+}
+// 추천 순서: 앞의 것을 알면 뒤가 쉬워져요
+const ROADS=[
+  ["AI를 바닥부터","수학 세 가지에서 AI 서비스까지",["linalg","calc","stats","dl","llm","llmapp","agent"]],
+  ["컴퓨터 속을 끝까지","스위치 하나에서 큰 서비스까지",["logic","os","lang","algo","sql","net","sec","system"]],
+  ["개발 첫걸음","매일 쓰는 도구부터",["terminal","git","algo","sql","net","system"]],
+  ["물리의 큰 흐름","공 던지기에서 우주까지",["motion","thermo","em","optics","rel","quantum","particle","cosmos"]],
+  ["물질을 알아 가기","원자에서 공장까지",["chem","react","organic","analysis","lifechem","drug","chemplant"]],
+  ["움직이는 기계","톱니에서 로봇과 비행까지",["machine","vehicle","ev","robot","flight","rail","sat"]],
+  ["전기가 일하는 법","전자기에서 신호와 전력망까지",["em","circuit","logic","signal","power"]],
+  ["짓고 만들기","재료에서 구조물까지",["material","maker","factory","build","civil","ancient","safety"]],
+  ["살아 있는 것","세포에서 몸과 진화까지",["cell","body","brain","medical","plant","evo"]],
+  ["가볍게 시작하기","생활에서 만나는 원리",["cook","play","music","game","money","hangul","city"]]
+];
+const doneOf=id=>{ try{ return JSON.parse(localStorage.getItem(`il-${id}-done`)||"[]").length; }catch(e){ return 0; } };
+const lastPlace=()=>{ try{ const x=JSON.parse(localStorage.getItem("il-last")), a=APPS.find(a=>a.id===x.id&&!a.soon); return a&&a.lessons[x.l]?{a,...x}:null; }catch(e){ return null; } };
+const norm=s=>s.toLowerCase().replace(/\s+/g,"");
+function render(){
+  const q=norm($("#q").value), hits=a=>a.lessons.map((l,i)=>[l,i]).filter(([l])=>norm(l).includes(q)), match=a=>norm(a.name+a.desc+a.group).includes(q)||hits(a).length;
+  const card=a=>{ const n=a.lessons.length, d=Math.min(n,doneOf(a.id)), T=a.soon||q?"div":"a", h=q&&!a.soon?hits(a).slice(0,4):[], go=a.soon?"준비 중":d===n?"✓ 다 봤어요":d?`${d} / ${n} 완료`:"시작하기 →";
+    return `<${T} class="app${a.soon?" soon":""}" data-accent="${a.accent}"${T==="a"?` href="${a.id}/index.html"`:""}>${q&&!a.soon?`<a href="${a.id}/index.html" tabindex="-1" aria-hidden="true">${art(a.id)}</a>`:art(a.id)}<div class="tx"><h3>${q&&!a.soon?`<a href="${a.id}/index.html" style="color:inherit;text-decoration:none">${esc(a.name)}</a>`:esc(a.name)}</h3><p>${esc(a.desc)}</p>${h.length?`<ul class="hits">${h.map(([l,i])=>`<li><a href="${a.id}/index.html#${i+1}-1">${i+1}강 ${esc(l)} →</a></li>`).join("")}</ul>`:""}<div class="ft"><span>레슨 ${n}개</span><b>${go}</b></div><div class="pg"><i style="width:${n?d/n*100:0}%"></i></div></div></${T}>`; };
+  const list=q?APPS.filter(match):APPS;
+  $("#mine").innerHTML=[...new Set(list.map(a=>a.group))].map(g=>{ const as=list.filter(a=>a.group===g); return `<div class="sec"><h2>${g}</h2><span>${q?"찾은":"직접 만든"} 앱 ${as.length}개</span></div><div class="apps">${as.map(card).join("")}</div>`; }).join("")||`<p class="none">‘${esc($("#q").value.trim())}’에 맞는 앱이 없어요. 짧은 낱말로 다시 찾아보세요.</p>`;
+  for(const id of ["roads","dilum","dilumHead"]) $("#"+id).hidden=!!q; $("#dilum").style.display=q?"none":""; $("#dilumHead").style.display=q?"none":"";
+  const open=$("#roads details")?.open, chip=id=>{ const a=APPS.find(a=>a.id===id); return `<li>${a.soon?`<span title="준비 중">${esc(a.name)}</span>`:`<a class="${doneOf(id)>=a.lessons.length?"ok":""}" href="${id}/index.html">${esc(a.name)}${doneOf(id)>=a.lessons.length?" ✓":""}</a>`}</li>`; };
+  $("#roads").innerHTML=`<div class="sec"><h2>이 순서로 배워 보세요</h2><span>처음이라면 하나를 골라 왼쪽부터</span></div>${[ROADS.slice(0,3),ROADS.slice(3)].map((rs,k)=>{ const h=`<div class="roads">${rs.map(([n,d,ids])=>`<div class="road"><h3>${n}</h3><p>${d}</p><ol>${ids.map(chip).join("")}</ol></div>`).join("")}</div>`; return k?`<details class="more"${open?" open":""}><summary>순서 ${rs.length}개 더 보기: ${rs.map(r=>r[0]).join(", ")}</summary>${h}</details>`:h; }).join("")}`;
+  const p=lastPlace(), el=$("#last"); el.hidden=!p; if(p){ el.href=`${p.a.id}/index.html#${p.l+1}-${p.s+1}`; el.dataset.accent=p.a.accent; el.innerHTML=`<span><small>이어서 하기</small>${esc(p.a.name)} ${p.l+1}강 ${p.s+1}단계</span><span>→</span>`; }
+  const ready=APPS.filter(a=>!a.soon), all=ready.reduce((s,a)=>s+a.lessons.length,0), d=ready.reduce((s,a)=>s+Math.min(a.lessons.length,doneOf(a.id)),0);
+  $("#lead").textContent=`직접 만든 앱 ${ready.length}개(레슨 ${all}개${d?`, ${d}개 완료`:""})와 Dilum Sanjaya의 앱 ${DILUM.length}개를 모았어요.`;
+}
+$("#q").addEventListener("input",render);
+$("#dilum").innerHTML=DILUM.map(s=>`<a class="app" data-accent="${COLOR[s.slug]||"indigo"}" href="${esc(s.url)}" target="_blank" rel="noopener">${art(s.slug)}<div class="tx"><h3>${esc(s.name)} ↗</h3><p>${esc(s.desc)}</p><div class="ft"><span>${esc(s.scale||s.cat)}</span></div></div></a>`).join("");
+$("#refs").textContent="화면 구성은 Dilum Sanjaya의 앱에서 영감을 받았고, 설명과 그림과 코드는 새로 만들었어요. 주제는 다음 사이트를 참고했어요: "+[...new Set(APPS.flatMap(a=>[...a.sites.map(x=>SITE_NAMES[x]||x),...(a.refs||[]).map(r=>r[0])]))].join(", ");
+const setTheme=t=>{ document.documentElement.dataset.theme=t; $("#theme").textContent=t==="dark"?"밝게":"어둡게"; };
+let saved=null; try{ saved=localStorage.getItem("il-app-theme"); }catch(e){}
+setTheme(saved||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light"));
+$("#theme").onclick=()=>{ const t=document.documentElement.dataset.theme==="dark"?"light":"dark"; setTheme(t); try{ localStorage.setItem("il-app-theme",t); }catch(e){} };
+render(); addEventListener("pageshow",render);
+</script>
+</body>
+</html>

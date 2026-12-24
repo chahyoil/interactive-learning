@@ -1,0 +1,7 @@
+"use strict";
+startCourse("wave",{chapters:[
+  ["흔들림의 기본",[SPRINGSHM,PENDULUM,SHMNRG,DAMPED,PHASE,DRIVEN]],
+  ["공명과 나아가는 파동",[RESCURVE,RESSTRUCT,WAVEPARAM,STRINGV,REFLECT]],
+  ["정상파와 겹치기",[STANDING,PIPEMODE,SUPERP,BEATS,TWOSRC]],
+  ["틈과 움직임과 지진파",[SLIT1,GRATING,DOPPLER2,SHOCK,SEISMICPS,EARTHLAYER]]
+],cases:CASES,sheet:SHEET});

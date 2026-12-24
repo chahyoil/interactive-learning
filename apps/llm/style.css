@@ -1,0 +1,12 @@
+/* LLM 작동 원리 앱만의 분위기: 따뜻한 원고지 */
+:root{
+  --bg:#ece7dd; --panel:#fdfbf6; --stage:#f7f2e8; --line:#ddd4c3; --line2:#b9ad97; --grid:#e8dfce;
+  --ink:#2a251d; --ink2:#585043; --ink3:#82786a; --outline:#2a251d; --shadow:#4d412c; --road:#cdbfa4; --line-art:#2b261e;
+}
+:root[data-theme="dark"]{
+  --bg:#12100c; --panel:#1f1b15; --stage:#181510; --line:#38311f; --line2:#5d5239; --grid:#272116;
+  --ink:#f8f3e8; --ink2:#d3c9b5; --ink3:#a0957e; --outline:#080603; --shadow:#000; --road:#655a40; --line-art:#080603;
+}
+.stage{background-image:linear-gradient(var(--grid) 1.5px,transparent 1.5px),linear-gradient(90deg,var(--grid) 1.5px,transparent 1.5px);background-size:44px 44px;background-position:center}
+.grid line{opacity:0} .wire.road{stroke-width:7}
+:root[data-theme="dark"] .pill.ok rect{fill:#17402a;stroke:#6cc287} :root[data-theme="dark"] .pill.ok text{fill:#d5f3dd}

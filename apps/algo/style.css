@@ -1,0 +1,12 @@
+/* 알고리즘 앱만의 분위기: 보드게임 판 */
+:root{
+  --bg:#e3e2ef; --panel:#fbfbfe; --stage:#f0f0f8; --line:#d2d1e3; --line2:#aaa8c6; --grid:#dedded;
+  --ink:#211f38; --ink2:#4c4a68; --ink3:#73718f; --outline:#211f38; --shadow:#353058; --road:#b9b6d3; --line-art:#211f38;
+}
+:root[data-theme="dark"]{
+  --bg:#0d0c17; --panel:#191828; --stage:#13121f; --line:#2d2b44; --line2:#4d4a70; --grid:#1f1d31;
+  --ink:#f1f0fa; --ink2:#c5c3dc; --ink3:#918eae; --outline:#07060d; --shadow:#000; --road:#5a5780; --line-art:#07060d;
+}
+.stage{background-image:radial-gradient(var(--grid) 5px,transparent 5.5px);background-size:40px 40px;background-position:center}
+.grid line{opacity:.25} .wire.road{stroke-width:7}
+:root[data-theme="dark"] .pill.ok rect{fill:#17402a;stroke:#6cc287} :root[data-theme="dark"] .pill.ok text{fill:#d5f3dd}

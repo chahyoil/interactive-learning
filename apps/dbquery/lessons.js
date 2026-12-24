@@ -1,0 +1,7 @@
+"use strict";
+startCourse("dbquery",{chapters:[
+  ["계획이 세워지는 길",[PIPELINE,STATS_,SELEST,COSTMODEL,SCANS,IDXONLY]],
+  ["조인을 직접 돌려 보기",[NLJOIN,HASHJOIN,MERGEJOIN,JOINCOST,JOINORDER]],
+  ["인덱스 설계와 정렬",[COMPIDX,COVERIDX,PARTFUNC,SORTMEM,TOPN]],
+  ["읽고 고치기",[EXPLAINA,ESTMISS,SLOWFUNC,OFFSETBIG,NPLUS1,PREPARED]]
+],cases:CASES,sheet:SHEET});

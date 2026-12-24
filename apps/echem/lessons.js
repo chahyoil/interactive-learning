@@ -1,0 +1,7 @@
+"use strict";
+startCourse("echem",{chapters:[
+  ["전자가 옮겨 가는 길",[OXNUM,HALFRXN,ACTSERIES,ACIDBASEHALF,REDOXTITR]],
+  ["전지 전압 계산하기",[STDPOT,CELLEMF,SALTBRIDGE,NERNST,GIBBSE,PHELEC]],
+  ["전기분해와 도금",[ELYSIS,COMPETE,FARADAY,PLATING,SMELT]],
+  ["부식 막기와 연료전지",[CORRCELL,CORRRATE,SACRIFICE,PROTCOAT,FUELCELL,H2CYCLE]]
+],cases:CASES,sheet:SHEET});

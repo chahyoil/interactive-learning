@@ -1,0 +1,7 @@
+"use strict";
+startCourse("diffeq",{chapters:[
+  ["변화 규칙을 식으로 쓰기",[ODEINTRO,SLOPEFIELD,GROWTHDECAY,COOLING,MIXTANK,LOGISTIC]],
+  ["풀어 보기와 수치로 풀기",[SEPARATE,EULERM,STEPERR,MIDPOINT,RK4M]],
+  ["용수철과 진동",[SPRINGODE,SOLVE2,DAMPED,FORCED,RLCODE,PENDODE]],
+  ["평형과 안정, 서로 얽힌 변화",[EQUIL,PHASELINE,PREDPREY,COMPETE,PHASEPLANE,CHAOSODE]]
+],cases:CASES,sheet:SHEET});

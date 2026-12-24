@@ -1,0 +1,7 @@
+"use strict";
+startCourse("farming",{chapters:[
+  ["땅 갈고 물 대기",[PLOW,PADDY,IRRIGATE,WATERWHEEL,TERRACE]],
+  ["심고 가꾸기",[SEEDSEL,SEEDBED,TRANSPLANT,WEED,MANURE,ROTATE]],
+  ["때 맞추고 함께 짓기",[SEASON,SOLARTERM,FARMCAL,DURE,PUMASI]],
+  ["거두고 갈무리하기",[THRESH,MILLING,GRAINSTORE,PESTDAMP,THREEFIELD,NORFOLK]]
+],cases:CASES,sheet:SHEET});

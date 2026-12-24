@@ -1,0 +1,7 @@
+"use strict";
+startCourse("aiaccel",{chapters:[
+  ["숫자 형식과 텐서 코어",[FLOATFMT,LOWPREC,TENSORCORE,MIXEDPREC,QUANTINT]],
+  ["루프라인과 커널 줄이기",[ROOFLINE,ARITHINT,FUSION,ATTNMEM,FLASHIDEA]],
+  ["추론: KV 캐시와 묶음 처리",[KVCACHE,KVSIZE,DECODEBW,BATCHTRADE,CONTBATCH]],
+  ["칩 여러 개로 나누기",[LINKS,ALLREDUCE,DATAPAR,ZEROSHARD,TENSORPAR,PIPEPAR,TRAINCOST]]
+],cases:CASES,sheet:SHEET});
