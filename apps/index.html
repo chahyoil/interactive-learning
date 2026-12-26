@@ -196,5 +196,6 @@ setTheme(saved||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light
 $("#theme").onclick=()=>{ const t=document.documentElement.dataset.theme==="dark"?"light":"dark"; setTheme(t); try{ localStorage.setItem("il-app-theme",t); }catch(e){} };
 render(); addEventListener("pageshow",render);
 </script>
+<script src="shared/extras.js"></script>
 </body>
 </html>
