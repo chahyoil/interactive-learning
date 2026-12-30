@@ -1,0 +1,108 @@
+/* 폰 버전(<앱>/m.html, m.html)에서만 불러와요. 웹 버전은 이 파일을 쓰지 않아요.
+   - 펼친 화면(너비 600px 이상): 책처럼 왼쪽은 그림, 오른쪽은 설명과 조작. 한 화면에 다 들어와요.
+   - 접은 화면(600px 미만): 웹의 좁은 화면 배치를 쓰고 윗줄만 줄여요. */
+.phone{-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+.phone body{overscroll-behavior-y:none}
+
+/* 윗줄: 한 줄로 */
+.phone .top{flex-wrap:nowrap;gap:7px;padding:7px 10px;padding-left:max(10px,env(safe-area-inset-left));padding-right:max(10px,env(safe-area-inset-right))}
+.phone .top .logo{display:none}
+.phone .top .tbtn,.phone .top .xbtn{min-height:38px;padding:5px 11px;display:inline-flex;align-items:center;font-size:13.5px}
+.phone .top .xbtn[hidden],.phone .top .tbtn[hidden]{display:none}
+.phone .xbtn .wide{display:none}
+.phone .course .top #theme,.phone .top #m3dbtn{font-size:0;padding:5px 11px} .phone .course .top #theme::before{content:"◐";font-size:17px;line-height:1} .phone .top #m3dbtn::before{content:"3D";font-size:13.5px}
+.phone .top a.tbtn.home{order:-1;font-size:18px;font-weight:700;padding:5px 13px}
+.phone .brand{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:15.5px}
+.phone .keys{display:none}
+
+/* 손가락으로 누르기 좋게 */
+.phone input[type=range]{height:34px;margin:0}
+.phone .picks button{min-height:40px;padding:6px 13px}
+.phone .opts button{min-height:46px;padding:10px 14px;font-size:15px}
+.phone .nav .btn{min-height:50px}
+.phone .stage .tbtn{min-height:38px;padding:5px 13px}
+.phone .zoom{bottom:56px}
+.phone .replay{bottom:10px}
+.phone #pickLesson{font-size:15px;font-weight:700;min-height:42px}
+.phone #m3d canvas{max-height:58vh;max-height:58dvh}
+.phone .page{overscroll-behavior:contain}
+.phone .xtoast{bottom:88px;width:max-content;max-width:min(520px,88vw)}
+
+/* 앱 모음 */
+.phone .wrap{padding:18px 14px 44px;padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env(safe-area-inset-right))}
+.phone .wrap h1{font-size:25px}
+.phone .wrap .lead{font-size:14.5px}
+.phone .wrap .find{margin-top:13px}
+.phone .xday .xbtn{min-height:38px}
+.phone .road a,.phone .road li span{padding:6px 12px}
+.phone .hits a{padding:7px 0}
+.phone .sec{margin:24px 0 10px;scroll-margin-top:62px}
+.phone .jump{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:12px -14px 0;padding:8px 14px;background:var(--bg)}
+.phone .jump::-webkit-scrollbar{display:none} .phone .jump[hidden]{display:none}
+.phone .jump button{flex:none;border:1.5px solid var(--line2);background:var(--panel);border-radius:99px;padding:6px 14px;min-height:40px;font-size:14px;font-weight:600;color:var(--ink)}
+
+/* ───── 펼친 화면 ───── */
+@media (min-width:600px){
+  .phone body.course{height:100vh;height:100dvh;overflow:hidden;font-size:15.5px}
+  .phone .course .main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;padding:8px}
+  .phone .course .main[hidden]{display:none}
+  .phone .course .center{display:flex;flex-direction:column;min-height:0;overflow:hidden}
+  .phone .course .right{min-height:0;gap:0}
+  .phone .course .goals{display:none}
+  .phone .head{padding:8px 8px 7px}
+  .phone .head h1{display:none}
+  .phone #pickLesson{margin:0;border-radius:10px}
+  .phone .head p{padding:5px 4px 0;line-height:1.45}
+  .phone .stage{position:relative;top:0;flex:1;height:auto;min-height:0;margin:0 8px;box-shadow:none}
+  .phone .steps{flex:none;padding:10px 4px 9px}
+  .phone .steps li{flex:1 1 0;min-width:0}
+  .phone .steps button{font-size:0;min-height:38px;padding:0}
+  .phone .steps i{width:28px;height:28px;margin:0 auto;font-size:12.5px}
+  .phone .steps li::before{top:18px}
+  .phone .talk{padding:12px 14px 12px}
+  .phone .body{overflow:auto;overscroll-behavior:contain}
+  .phone .course .nav{position:static;padding:0;border:0;background:none}
+  .phone .nav #prev{flex:0 0 64px}
+  /* 윗줄 */
+  .phone .tabs{order:0;width:auto;margin:0 0 0 4px;gap:2px}
+  .phone .tabs button{flex:none;padding:7px 11px;font-size:14px;min-height:38px}
+  .phone .top .find{order:0;flex:0 1 150px;width:auto;min-width:86px}
+  .phone .top .find input{min-height:38px}
+  .phone .top .find ul{width:min(360px,70vw)}
+  /* 연습과 요약표 */
+  .phone .page{padding:16px 16px 40px}
+  .phone .exam .q{padding:18px 20px}
+}
+@media (min-width:600px){
+  .phone .apps{grid-template-columns:repeat(auto-fill,minmax(212px,1fr));gap:11px}
+  .phone .pic{height:122px}
+  .phone .app .tx{padding:11px 13px 12px}
+  .phone .app h3{font-size:16px} .phone .app p{font-size:13px;line-height:1.5}
+  .phone .roads{grid-template-columns:1fr 1fr}
+}
+@media (min-width:700px){
+  .phone .exam{grid-template-columns:minmax(0,1fr) 230px}
+  .phone .sheet{grid-template-columns:1fr 1fr}
+}
+
+/* ───── 접은 화면 ───── */
+@media (max-width:599px){
+  .phone .course .top{flex-wrap:wrap;row-gap:6px}
+  .phone .course .top{gap:5px;padding:7px 8px}
+  .phone .course .top .brand{flex:1 1 0;min-width:44px;font-size:14.5px}
+  .phone .course .top .brand em{background:none;padding:0}
+  .phone .course .top .sp{display:none}
+  .phone .course .top .xbar{gap:5px}
+  .phone .course .top .tbtn,.phone .course .top .xbtn{padding:5px 9px;font-size:13px}
+  .phone .course .tabs{order:9;width:auto;flex:1 1 auto;margin:0}
+  .phone .course .tabs button{padding:6px 4px;min-height:38px;font-size:14px}
+  .phone .course .top .find{order:10;flex:0 1 112px;width:auto}
+  .phone .course .top .find input{min-height:38px}
+  .phone .top .find ul{position:fixed;left:8px;right:8px;top:104px;width:auto}
+  .phone .head h1{display:none}
+  .phone .head p{padding:0 4px 4px}
+  .phone .nav{padding-bottom:max(12px,env(safe-area-inset-bottom))}
+  .phone .app{flex-direction:row} .phone .app>a:first-child{flex:none} .phone .pic{flex:none;width:118px;height:auto;min-height:108px;border-bottom:0;border-right:1px solid var(--line)}
+  .phone .app>a:first-child .pic{height:100%}
+  .phone .app .tx{padding:10px 12px;min-width:0} .phone .app h3{font-size:16px} .phone .app p{font-size:13.5px;line-height:1.5}
+}
