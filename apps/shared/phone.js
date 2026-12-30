@@ -13,6 +13,30 @@ function phone(href){
 const fix=e=>{ const a=e.target.closest?.("a[href]"); if(!a) return; const to=phone(a.getAttribute("href")); if(to) a.href=to; };
 for(const t of ["pointerdown","focusin","click"]) addEventListener(t,fix,true);
 
+/* ───── 읽어 주기가 폰에서 끊기지 않게 ─────
+   안드로이드의 음성은 PC와 달라요. pause()가 '잠깐 멈춤'이 아니라 '끝'이고, cancel() 바로 뒤의 speak()를 삼키기도 하고, 끝났다는 신호 없이 멈추기도 해요.
+   그래서 extras.js가 쓰는 speechSynthesis를 감싸서, 문장 하나씩 지켜보다가 끊기면 그 문장부터 다시 읽어요. */
+const SS=window.speechSynthesis;
+if(SS&&!HOME){
+  const speak=SS.speak.bind(SS), cancel=SS.cancel.bind(SS), now=()=>performance.now();
+  let cur=null, cut=-1e9, pace=180, starts=true; // pace: 한 글자를 읽는 데 걸리는 시간(ms). 읽으면서 맞춰 가요
+  const off=c=>{ clearTimeout(c.t); clearTimeout(c.g); c.u=null; };
+  const guard=(c,ms)=>{ clearTimeout(c.g); c.g=setTimeout(()=>{ if(cur===c) again(c); },ms); };
+  const finish=(c,e)=>{ off(c); cur=null; c.of.onend?.(e); };
+  const again=(c,e)=>{ if(++c.n>3) return finish(c,e); if(c.on) pace=Math.min(400,pace*1.3); off(c); cancel(); attempt(c,300); };
+  const limit=c=>(pace*c.of.text.length/(c.of.rate||1)*1.6+2500)*(1+c.n*.5);
+  function attempt(c,wait){ c.t=setTimeout(()=>{ if(cur!==c) return;
+    const o=c.of, u=c.u=new SpeechSynthesisUtterance(o.text), mine=()=>cur===c&&c.u===u; u.lang=o.lang; u.rate=o.rate; if(o.voice) u.voice=o.voice; c.on=0;
+    u.onstart=()=>{ if(mine()){ c.on=now(); guard(c,limit(c)); } };
+    u.onend=e=>{ if(!mine()) return; if(!c.on) starts=false; else if(o.text.length>14) pace=Math.max(90,Math.min(400,pace*.6+(now()-c.on)*(o.rate||1)/o.text.length*.4)); finish(c,e); };
+    u.onerror=e=>{ if(!mine()) return; again(c,e); };
+    speak(u); guard(c,starts?4000:limit(c)+2000);
+  },wait); }
+  SS.pause=SS.resume=()=>{};
+  SS.cancel=()=>{ const c=cur; cur=null; if(c){ off(c); if(c.on) cut=now(); } cancel(); };
+  SS.speak=o=>{ if(cur) off(cur); cur={of:o,n:0}; attempt(cur,Math.max(0,300-(now()-cut))); };
+}
+
 if(!HOME){ const a=q('.top a.tbtn'); if(a){ a.classList.add("home"); a.textContent="←"; a.setAttribute("aria-label","앱 모음으로"); a.href=root+"m.html"; } return; }
 
 /* ───── 앱 모음 ───── */
