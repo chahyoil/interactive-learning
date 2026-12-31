@@ -1,0 +1,4 @@
+// 모든 단계 자동 시험: node test.mjs [장 번호] [레슨 id]   (화면에서는 쓰지 않아요)
+import {createRequire} from 'node:module'; import fs from 'node:fs'; const require=createRequire(import.meta.url), D=new URL('.',import.meta.url).pathname.replace(/^\/(\w:)/,'$1'); const [,,ch,id]=process.argv; const SW=require(D+'mission.js'); global.SW=SW; const X=global.LX; X.lines=+process.env.L||24; X.cols=+process.env.C||100; let n=0,m=0,bad=0;
+for(let i=1;i<=10;i++){ if(ch&&+ch!==i||!fs.existsSync(D+`ch${i}.js`)) continue; const L=require(D+`ch${i}.js`), t0=Date.now(); let b=0; for(const l of L){ if(id&&l.id!==id) continue; n++; m+=l.steps.length; for(const e of SW.test(l.src||l)){ b++; console.log('✗ '+e+'\n'); } } bad+=b; console.log(`${i}장: ${L.length}레슨, 틀린 곳 ${b} (${Date.now()-t0}ms)`); }
+console.log(`모두 ${n}레슨 ${m}단계, 틀린 곳 ${bad}`); process.exit(bad?1:0);
